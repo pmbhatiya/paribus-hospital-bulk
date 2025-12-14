@@ -1,0 +1,5 @@
+# dev/test only (not needed for runtime)
+pytest==8.3.4
+pytest-asyncio==0.24.0
+respx==0.21.1
+
